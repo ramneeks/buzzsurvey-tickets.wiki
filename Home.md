@@ -2,9 +2,12 @@ Welcome to the buzzsurvey-tickets wiki!
 
 Buzz 101:- Create/Edit Survey Form, Test Scenarios/Scripts
 
-Must display Survey header without the survey ID, upper left hand most white column
+Must display Survey header without the survey ID, upper left hand most white column  
+
 Survey state must not be displayed
+
 Actions drop-down menu must be disabled and different colour
+
 Inventory tab must be disabled and of a different colour
 Upon clicking a field, field name must change in font size, text line must change colour and “*” must change font size.
 Upon clicking Title, date scheduled, time scheduled, floor type, access type or lift, picker must be displayed and surveyor must be able to select an option from the list
